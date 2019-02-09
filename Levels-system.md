@@ -9,6 +9,7 @@
 ## Leveling algorithm
 ```
 public static function addExperience($id, $amount) {
+
      // Find user to work with
      $user = User::find($id); 
 
@@ -27,5 +28,6 @@ public static function addExperience($id, $amount) {
 
      // Save user in database
      $user->save();
+
 }
 ```
