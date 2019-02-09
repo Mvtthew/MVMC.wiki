@@ -23,7 +23,7 @@ public static function addExperience($id, $amount) {
          $user->level++;
 
          // Add next level exp goal
-         $user->exp_next += $user->exp_next*0.2;
+         $user->exp_next += $user->exp_next*[LEVEL_MODIFIER];
      }
 
      // Save user in database
