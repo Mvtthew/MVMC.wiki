@@ -1,1 +1,1 @@
-Welcome to the projectpan wiki!
+Welcome to the My Virtual Make-up Collection wiki!
